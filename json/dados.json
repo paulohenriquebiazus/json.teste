@@ -1,0 +1,37 @@
+[
+    {
+        "nome": "Jason",
+        "idade": 15,
+        "cidade": "Foz",
+        "escola?": "agora fodeu"
+    },
+
+    {
+        "nome": "Kreison",
+        "idade": 16,
+        "cidade": "RJ",
+        "escola?": "talvez fodendo"
+    },
+
+    {
+        "nome": "Cleide",
+        "idade": 42,
+        "cidade": "SP",
+        "escola?": "nem fodendo"
+    },
+
+    {
+        "nome": "Maria",
+        "idade": 12,
+        "cidade": "SP",
+        "escola?": "tudo fodendo"
+    },
+
+    {
+        "nome": "Marcão",
+        "idade": 32,
+        "cidade": "SP",
+        "escola?": "só as vezes"
+    }
+
+]
