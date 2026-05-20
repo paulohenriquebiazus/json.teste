@@ -1,37 +1,23 @@
 [
     {
-        "nome": "Jason",
-        "idade": 15,
-        "cidade": "Foz",
-        "escola?": "agora fodeu"
-    },
-
-    {
-        "nome": "Kreison",
+        "nome": "Calebe",
         "idade": 16,
-        "cidade": "RJ",
-        "escola?": "talvez fodendo"
+        "apelido": "Orca",
+        "problemas": "gordura"
     },
 
     {
-        "nome": "Cleide",
-        "idade": 42,
-        "cidade": "SP",
-        "escola?": "nem fodendo"
+        "nome": "Paulo",
+        "idade": 15,
+        "apelido": "Jacaré",
+        "problemas": "metabolismo"
     },
 
     {
-        "nome": "Maria",
-        "idade": 12,
-        "cidade": "SP",
-        "escola?": "tudo fodendo"
-    },
-
-    {
-        "nome": "Marcão",
-        "idade": 32,
-        "cidade": "SP",
-        "escola?": "só as vezes"
+        "nome": "Luiz",
+        "idade": 14,
+        "apelido": "Tubarão",
+        "problemas": "namorada/clone feminino do Calebe"
     }
-
+    
 ]
